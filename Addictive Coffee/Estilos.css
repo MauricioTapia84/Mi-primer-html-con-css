@@ -1,0 +1,233 @@
+/* Estilos generales del documento */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #bef0f5;
+    margin: 0;
+    padding: 0;
+    color: black;
+    font-size: 20px;
+    background-image: url("Image/fondo.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Contenedor principal para centrar el contenido */
+main {
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* Títulos */
+h1, h2, h3, h4 {
+    margin: 0;
+    text-align: center;
+}
+
+h1 {
+    font-size: 100px;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+h3 {
+    font-size: 30px;
+}
+
+h4 {
+    font-size: 25px;
+}
+
+/* Sección del logo (imagen de fondo y texto) */
+#image-fondo {
+    background: url('Image/fondo-logo.jpg') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+#cuadro-logo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    width: 600px;
+    background: rgba(184, 211, 185, 0.76);
+    box-shadow: 0 0 10px rgb(0, 0, 0);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+/* Cuadros de contenido */
+#cuadro-fondo {
+    background: #bef0f5;
+    box-shadow: 0 0 10px rgb(0, 0, 0);
+    max-width: 1200px; 
+    margin: 20px auto;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.cuadro-base {
+    max-width: 1000px;
+    margin: 40px auto;
+    border-radius: 8px;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.377);
+}
+
+.cuadro-contenido p {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* Tabla del menú */
+.tabla-moderna {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 20px;
+}
+
+.tabla-moderna td {
+    padding: 0;
+    text-align: center;
+    width: 33.33%;
+    vertical-align: top;
+}
+
+/* Estilos de los ítems de menú */
+.item-menu {
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.item-menu img {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Mantiene la imagen cuadrada */
+    object-fit: cover; /* Evita la deformación de la imagen */
+    display: block;
+    transition: transform 0.3s ease-in-out;
+}
+
+.item-menu:hover img {
+    transform: scale(1.05); /* Efecto de zoom */
+}
+
+/* Estilos del menú desplegable - Solución al texto cortado */
+.menu-desplegable {
+    position: absolute;
+    /* Centra el menú en la celda del item */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+
+    /* Permite que el menú se adapte al tamaño de su contenido */
+    max-width: 350px;
+    width: 90%; /* Ajusta el ancho para que no sea muy grande en móviles */
+    height: auto; 
+
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 8px;
+    z-index: 10;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+
+    /* Animación de aparición suave */
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.4s ease-out, visibility 0.4s ease-out;
+}
+
+/* Muestra el menú al pasar el mouse */
+.item-menu:hover .menu-desplegable {
+    visibility: visible;
+    opacity: 1;
+}
+
+.menu-desplegable h4 {
+    margin-top: 0;
+    font-size: 1.5em;
+    color: #38a169;
+    text-align: center;
+}
+
+.menu-desplegable ul, .menu-desplegable p {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.menu-desplegable li {
+    font-size: 1em;
+    padding: 5px 0;
+    text-align: left;
+}
+
+/* Footer */
+footer {
+    background-color: #0d0924d0;
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex; /* Usamos Flexbox para alinear las secciones */
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: #aaa;
+}
+
+/* Nuevas reglas para la sección de referencias */
+.footer-seccion {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2); /* Línea divisoria sutil */
+}
+
+.footer-seccion h4 {
+    color: #fff;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.footer-seccion ul {
+    flex-direction: column; /* Apila los enlaces de referencia verticalmente */
+    gap: 5px;
+}
